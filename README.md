@@ -1,6 +1,9 @@
 # Clean blocked running cron
 
-[![License: MIT](https://img.shields.io/github/license/blackbird-agency/magento-2-category-empty-button.svg?style=flat-square)](./LICENSE)
+[![License: MIT](https://img.shields.io/github/license/blackbird-agency/magento-2-clean-blocked-running-cron.svg?style=flat-square)](./LICENSE)
+
+- Store: <https://store.bird.eu/en/clean-blocked-running-cron-magento-2.html>
+- Support: <https://support.bird.eu/> or <support@bird.eu>
 
 This module add a CLI command which allows you to end a CRON job that is running for a defined time.
 The free source is available at the [GitHub repository](https://github.com/blackbird-agency/magento-2-clean-blocked-running-cron).
@@ -58,8 +61,8 @@ The idea is to use this command in your crontab for each job which sometime bloc
 
 For further information, contact us:
 
-- by email: hello@bird.eu
-- or by form: [https://black.bird.eu/en/contacts/](https://black.bird.eu/contacts/)
+- by email: support@bird.eu
+- or by form: [https://support.bird.eu/](https://support.bird.eu/)
 
 ## Authors
 
